@@ -4,7 +4,7 @@ Probably need to set up own CA to sign certificates then use these:
 
 https://datacenteroverlords.com/2012/03/01/creating-your-own-ssl-certificate-authority/
 
-At the moment having multiple self signed certificates added as described below doesnt work because curl like that all Opal certificates hash to the same value - it can only deal with the first one.
+At the moment having multiple self signed certificates added as described below doesnt work because curl like it that all Opal certificates hash to the same value - it can only deal with the first one.
 
 
 To mitigate the chance of MITM attacks being made on analysts through impersonation of Study Opal Servers we ask that studies use SSL certificates to communicate using the HTTPS protocol.
